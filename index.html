@@ -163,15 +163,16 @@
           onFilter: (filteredRows) => {
             if (!svgControl) return;
             const visibleIds = filteredRows.flatMap(r => rowToSvgIds.get(r._rowId) || []);
-            svgControl.filterByIds(visibleIds);
 
-            // Ocultar enlaces cuyos dos extremos no estén ambos visibles
+            // Agregar IDs de enlaces cuyos DOS extremos estén en los filtrados
             const siglasVisibles = new Set(filteredRows.map(r => r.sigla));
             svgDoc.querySelectorAll('line[data-fuente][data-destino]').forEach(line => {
               const ok = siglasVisibles.has(line.getAttribute('data-fuente'))
                       && siglasVisibles.has(line.getAttribute('data-destino'));
-              line.style.display = ok ? '' : 'none';
+              if (ok) visibleIds.push(line.id);
             });
+
+            svgControl.filterByIds(visibleIds);
           }
         });
 
