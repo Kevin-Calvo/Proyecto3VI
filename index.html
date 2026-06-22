@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Red de Cursos – Ing. Producción Industrial – TEC</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { overflow: hidden; height: 100vh; font-family: Arial, sans-serif;
+           display: flex; flex-direction: column; }
+
+    #titulo-panel {
+      background: #2c3e50;
+      color: white;
+      padding: 8px 15px;
+      font-size: 13px;
+      font-weight: bold;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    #split {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    #svg-panel {
+      background: white;
+      overflow: auto;
+      position: relative;
+    }
+
+    #svg-panel object {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #table-panel {
+      background: #f5f5f5;
+      padding: 15px;
+      overflow: auto;
+    }
+
+    .gutter.gutter-vertical {
+      background: #27ae60;
+      cursor: row-resize;
+      height: 6px !important;
+      flex-shrink: 0;
+    }
+
+    .gutter.gutter-vertical:hover { background: #1e8449; }
+  </style>
+  <link rel="stylesheet" href="simple-table.css">
+  <link rel="stylesheet" href="simple-details.css">
+  <script src="https://cdn.jsdelivr.net/npm/split.js@1.6.5/dist/split.min.js"></script>
+  <script src="simple-table.js"></script>
+</head>
+<body>
+  <div id="titulo-panel">
+    Red de Cursos – Licenciatura en Ingeniería en Producción Industrial – Tecnológico de Costa Rica
+  </div>
+  <div id="split">
+    <div id="svg-panel">
+      <object id="svg-object" type="image/svg+xml" data="red_cursos.svg"></object>
+    </div>
+    <div id="table-panel">
+      <div id="tabla"></div>
+    </div>
+  </div>
+
+  <script src="svg-controls.js"></script>
+  <script src="simple-details.js"></script>
+  <script>
+    let table = null;
+    let svgControl = null;
+    let svgToRowId = new Map();
+    let rowToSvgIds = new Map();
+
+    function loadDataFromSVG() {
+      const svgObject = document.getElementById('svg-object');
+
+      svgObject.addEventListener('load', function () {
+        const svgDoc = svgObject.contentDocument;
+        if (!svgDoc) { console.error('No se pudo acceder al SVG'); return; }
+
+        svgToRowId.clear();
+        rowToSvgIds.clear();
+
+        const vRows = svgDoc.getElementsByTagName('v:row');
+        for (let row of vRows) {
+          const rowId = row.getAttribute('id');
+          const hrefs = row.getAttribute('hrefs');
+          if (rowId && hrefs) {
+            const ids = hrefs.split(',').map(h => h.trim()).filter(Boolean);
+            rowToSvgIds.set(rowId, ids);
+            ids.forEach(svgId => svgToRowId.set(svgId, rowId));
+          }
+        }
+
+        if (svgToRowId.size === 0) {
+          svgDoc.querySelectorAll('[href]').forEach(el => {
+            const href = el.getAttribute('href');
+            if (href && href.startsWith('#') && el.id) {
+              const rowId = href.substring(1);
+              svgToRowId.set(el.id, rowId);
+              if (!rowToSvgIds.has(rowId)) rowToSvgIds.set(rowId, []);
+              rowToSvgIds.get(rowId).push(el.id);
+            }
+          });
+        }
+
+        let factTable = null;
+        for (let t of svgDoc.getElementsByTagName('v:table')) {
+          if (t.getAttribute('visualization') === 'chart') { factTable = t; break; }
+        }
+        if (!factTable) {
+          for (let t of svgDoc.querySelectorAll('table')) {
+            if (t.getAttribute('visualization') === 'chart') { factTable = t; break; }
+          }
+        }
+        if (!factTable) { console.error('<v:table visualization="chart"> no encontrado'); return; }
+
+        const columnNames = factTable.getAttribute('columns').split(',').map(c => c.trim());
+        const data = [];
+        for (let row of factTable.getElementsByTagName('v:row')) {
+          const rowId = row.getAttribute('id');
+          const parts = row.textContent.trim().split(',');
+          const record = { _rowId: rowId };
+          columnNames.forEach((col, idx) => {
+            let val = (parts[idx] || '').trim();
+            record[col] = isNaN(val) || val === '' ? val : parseFloat(val);
+          });
+          data.push(record);
+        }
+        if (data.length === 0) { console.error('No se encontraron filas'); return; }
+
+        const columns = Object.keys(data[0])
+          .filter(k => k !== '_rowId')
+          .map(key => ({
+            field: key,
+            title: key.charAt(0).toUpperCase() + key.slice(1).replace(/_/g, ' '),
+            width: (100 / (Object.keys(data[0]).length - 1)) + '%'
+          }));
+
+        const detailBox = new SimpleDetail({ title: "Detalle del Curso" });
+
+        table = new SimpleTable("tabla", {
+          data,
+          columns,
+          selectable: true,
+          onRowSelect: (selectedRows) => {
+            if (!svgControl) return;
+            const ids = [];
+            selectedRows.forEach(row => {
+              for (let [svgId, refRowId] of svgToRowId.entries())
+                if (refRowId === row._rowId) ids.push(svgId);
+            });
+            svgControl.selectMultiple(ids);
+          },
+          onRowDblClick: (rowData) => detailBox.show(rowData, columns),
+          onFilter: (filteredRows) => {
+            if (!svgControl) return;
+            const visibleIds = filteredRows.flatMap(r => rowToSvgIds.get(r._rowId) || []);
+            svgControl.filterByIds(visibleIds);
+
+            // Ocultar enlaces cuyos dos extremos no estén ambos visibles
+            const siglasVisibles = new Set(filteredRows.map(r => r.sigla));
+            svgDoc.querySelectorAll('line[data-fuente][data-destino]').forEach(line => {
+              const ok = siglasVisibles.has(line.getAttribute('data-fuente'))
+                      && siglasVisibles.has(line.getAttribute('data-destino'));
+              line.style.display = ok ? '' : 'none';
+            });
+          }
+        });
+
+        // Ctrl+clic en la TABLA: acumula selección individual
+        // simple-table.js guarda la referencia al objeto fila en tr._rowData (no data-row-idx).
+        // Usamos capture:true para interceptar antes que el listener de la librería.
+        document.getElementById('tabla').addEventListener('click', (e) => {
+          if (!e.ctrlKey && !e.metaKey) return;
+          const tr = e.target.closest('tr');
+          if (!tr || !tr._rowData || !table) return;
+          e.stopImmediatePropagation();
+          e.preventDefault();
+          const row = tr._rowData;
+          table.selectedRows.has(row) ? table.selectedRows.delete(row) : table.selectedRows.add(row);
+          table.lastSelected = row;
+          table.render();
+          if (typeof table.options.onRowSelect === 'function')
+            table.options.onRowSelect(Array.from(table.selectedRows));
+        }, true);
+
+        const connectSVGControl = () => {
+          if (!svgObject.__SVGControl) { setTimeout(connectSVGControl, 50); return; }
+          svgControl = svgObject.__SVGControl;
+
+          svgControl.setCallback('select', (svgElement) => {
+            if (!table) return;
+            table.selectedRows.clear();
+            if (svgElement && svgToRowId.has(svgElement.id)) {
+              const row = table.data.find(r => String(r._rowId) === String(svgToRowId.get(svgElement.id)));
+              if (row) table.selectedRows.add(row);
+            }
+            table.render();
+          });
+
+          svgControl.setCallback('multiSelect', (svgElements) => {
+            if (!table) return;
+            table.selectedRows.clear();
+            svgElements.forEach(el => {
+              if (el && svgToRowId.has(el.id)) {
+                const row = table.data.find(r => String(r._rowId) === String(svgToRowId.get(el.id)));
+                if (row && !table.selectedRows.has(row)) table.selectedRows.add(row);
+              }
+            });
+            table.render();
+            if (typeof table.options.onRowSelect === 'function')
+              table.options.onRowSelect(Array.from(table.selectedRows));
+          });
+
+          svgControl.setCallback('dblclick', (svgElement) => {
+            if (!table || !svgElement) return;
+            const row = table.data.find(r => String(r._rowId) === String(svgToRowId.get(svgElement.id)));
+            if (row) detailBox.show(row, columns);
+          });
+
+          // Ctrl+clic en el SVG: re-lanza el click como shiftKey=true
+          // para acumular selección usando la lógica ya existente de la librería
+          svgDoc.addEventListener('click', (e) => {
+            if (!e.ctrlKey && !e.metaKey) return;
+            e.stopPropagation();
+            e.preventDefault();
+            e.target.dispatchEvent(new MouseEvent('click', {
+              bubbles: true, cancelable: true,
+              shiftKey: true,
+              clientX: e.clientX, clientY: e.clientY
+            }));
+          }, true);
+        };
+        connectSVGControl();
+      });
+    }
+
+    Split(["#svg-panel", "#table-panel"], {
+      sizes: [60, 40],
+      direction: "vertical",
+      gutterSize: 6,
+      minSize: [100, 150]
+    });
+
+    loadDataFromSVG();
+  </script>
+</body>
+</html>

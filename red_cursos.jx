@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{# =========================================================
+   Red de Cursos - plantilla genérica para cualquier plan
+   de estudios.
+========================================================= #}
+{% set sem_extent = nodos | extent("semestre") %}
+{% set semestre_min = sem_extent.0 %}
+{% set semestre_max = sem_extent.1 %}
+
+{% set semestres_todos = nodos | map("semestre") %}
+{% set semestres_unicos = semestres_todos | unique %}
+
+{% set max_por_bloque = 0 %}
+{% for s in semestres_unicos %}
+{% set conteo_temp = semestres_todos | select(s) %}
+{% set conteo = conteo_temp | length %}
+{% if conteo > max_por_bloque %}{% set max_por_bloque = conteo %}{% endif %}
+{% endfor %}
+
+{% set areas_unicas = nodos | map("area") | unique %}
+{% set num_areas = areas_unicas | length %}
+{% set paleta = ["#3498db","#9b59b6","#1abc9c","#e74c3c","#e67e22","#f1c40f","#27ae60","#16a085","#2980b9","#8e44ad","#c0392b","#7f8c8d"] %}
+{% set color_scale = scaleOrdinal() | domain(areas_unicas) | range(paleta) %}
+
+{% set creditos_extent = nodos | extent("creditos") %}
+{% set radio_scale = scaleLinear() | domain(creditos_extent) | range([12,32]) | clamp(true) %}
+
+{% set horas_extent = nodos | extent("horas") %}
+{% set borde_scale = scaleLinear() | domain(horas_extent) | range([1,4]) | clamp(true) %}
+
+{# Layout constants #}
+{% set leyenda_ancho = 200 %}
+{% set col_ancho = 160 %}
+{% set col_separacion = 50 %}
+{% set nodo_separacion = 95 %}
+{% set inicio_x = leyenda_ancho + 20 %}
+{% set inicio_y = 100 %}
+{% set ancho_total = inicio_x + (semestre_max + 1) * (col_ancho + col_separacion) + 20 %}
+{% set leyenda_alto = 30 + num_areas * 16 + 70 %}
+{% set alto_nodos = inicio_y + max_por_bloque * nodo_separacion + 40 %}
+{% set alto_total = alto_nodos %}
+{% if leyenda_alto > alto_total %}{% set alto_total = leyenda_alto %}{% endif %}
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:v="https://odviz.org/1.0/"
+     width="{{ ancho_total }}" height="{{ alto_total }}" viewBox="0 0 {{ ancho_total }} {{ alto_total }}">
+
+  <metadata>
+    <v:table name="cursos"
+             description="Red de cursos generada a partir del plan de estudios"
+             visualization="chart"
+             columns="id,nombre,sigla,semestre,creditos,horas,area"
+             primaryKey="id">
+{% for nodo in nodos %}
+      <v:row id="nodo-{{ loop.index }}" hrefs="circulo-{{ loop.index }},texto-{{ loop.index }},sigla-{{ loop.index }}">
+        {{ loop.index }},{{ nodo.nombre }},{{ nodo.sigla }},{{ nodo.semestre }},{{ nodo.creditos }},{{ nodo.horas }},{{ nodo.area }}
+      </v:row>
+{% endfor %}
+    </v:table>
+  </metadata>
+
+  <defs>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.25"/>
+    </filter>
+    <marker id="flecha-requisito" markerWidth="10" markerHeight="7"
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555"/>
+    </marker>
+    <marker id="flecha-correquisito" markerWidth="10" markerHeight="7"
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e67e22"/>
+    </marker>
+  </defs>
+
+  <!-- FONDO -->
+  <rect width="{{ ancho_total }}" height="{{ alto_total }}" fill="#f8f9fa"/>
+
+  <!-- TÍTULO -->
+  <text x="{{ ancho_total / 2 }}" y="30" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2c3e50">
+    Red de Cursos del Plan de Estudios
+  </text>
+
+  <!-- =====================================================
+       LEYENDA — separada del área de nodos, en el lado
+       izquierdo, debajo del título
+  ====================================================== -->
+  <rect x="5" y="45" width="{{ leyenda_ancho - 10 }}" height="{{ leyenda_alto }}"
+        fill="white" rx="6" stroke="#dee2e6" stroke-width="1"/>
+
+  <text x="15" y="62" font-family="Arial,sans-serif" font-size="11"
+        font-weight="bold" fill="#2c3e50">ÁREAS:</text>
+{% for area_item in areas_unicas %}
+  <circle cx="22" cy="{{ 75 + (loop.index - 1) * 16 }}" r="6"
+          fill="{{ color_scale | scale(area_item) }}"/>
+  <text x="34" y="{{ 79 + (loop.index - 1) * 16 }}" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">{{ area_item }}</text>
+{% endfor %}
+
+{% set y_sep = 75 + num_areas * 16 + 8 %}
+  <line x1="10" y1="{{ y_sep }}" x2="{{ leyenda_ancho - 15 }}" y2="{{ y_sep }}"
+        stroke="#dee2e6" stroke-width="1"/>
+
+  <line x1="15" y1="{{ y_sep + 10 }}" x2="45" y2="{{ y_sep + 10 }}"
+        stroke="#555" stroke-width="1.5" marker-end="url(#flecha-requisito)"/>
+  <text x="50" y="{{ y_sep + 14 }}" font-size="10" font-family="Arial,sans-serif" fill="#2c3e50">Requisito</text>
+
+  <line x1="15" y1="{{ y_sep + 26 }}" x2="45" y2="{{ y_sep + 26 }}"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)"/>
+  <text x="50" y="{{ y_sep + 30 }}" font-size="10" font-family="Arial,sans-serif" fill="#2c3e50">Correquisito</text>
+
+  <text x="15" y="{{ y_sep + 46 }}" font-size="9" font-family="Arial,sans-serif" fill="#7f8c8d">Tamaño = créditos</text>
+  <text x="15" y="{{ y_sep + 58 }}" font-size="9" font-family="Arial,sans-serif" fill="#7f8c8d">Borde = horas</text>
+
+  <!-- =====================================================
+       CABECERAS Y SEPARADORES DE SEMESTRE
+  ====================================================== -->
+{% for s in semestres_unicos %}
+{% set col_cx = inicio_x + s * (col_ancho + col_separacion) + col_ancho / 2 %}
+  <text x="{{ col_cx }}" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre {{ s }}
+  </text>
+  <line x1="{{ inicio_x + s * (col_ancho + col_separacion) }}" y1="60"
+        x2="{{ inicio_x + s * (col_ancho + col_separacion) + col_ancho }}" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="{{ inicio_x + s * (col_ancho + col_separacion) + col_ancho / 2 }}" y1="62"
+        x2="{{ inicio_x + s * (col_ancho + col_separacion) + col_ancho / 2 }}" y2="{{ alto_total - 10 }}"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+{% endfor %}
+
+  <!-- =====================================================
+       ENLACES
+       El cy de cada nodo = inicio_y + fila * nodo_separacion
+       donde fila = posición del nodo dentro de su semestre
+       (contando desde 0 los nodos con ese semestre en el
+       arreglo nodos[], en orden de aparición).
+       Lo calculamos igual que en la sección NODOS.
+  ====================================================== -->
+{% for enlace in enlaces %}
+{% set match_fuente = nodos | selectattr("sigla", "equalto", enlace.fuente) %}
+{% set match_destino = nodos | selectattr("sigla", "equalto", enlace.destino) %}
+{% set nf = match_fuente.0 %}
+{% set nd = match_destino.0 %}
+
+{# Calcular fila del nodo fuente #}
+{% set mismos_f = nodos | selectattr("semestre", "equalto", nf.semestre) %}
+{% set fila_f = 0 %}
+{% set encontrado_f = 0 %}
+{% for m in mismos_f %}
+{% if m.sigla == nf.sigla %}{% set encontrado_f = 1 %}
+{% else %}{% if encontrado_f == 0 %}{% set fila_f = fila_f + 1 %}{% endif %}
+{% endif %}
+{% endfor %}
+
+{# Calcular fila del nodo destino #}
+{% set mismos_d = nodos | selectattr("semestre", "equalto", nd.semestre) %}
+{% set fila_d = 0 %}
+{% set encontrado_d = 0 %}
+{% for m in mismos_d %}
+{% if m.sigla == nd.sigla %}{% set encontrado_d = 1 %}
+{% else %}{% if encontrado_d == 0 %}{% set fila_d = fila_d + 1 %}{% endif %}
+{% endif %}
+{% endfor %}
+
+{% set cx_f = inicio_x + nf.semestre * (col_ancho + col_separacion) + col_ancho / 2 %}
+{% set cy_f = inicio_y + fila_f * nodo_separacion %}
+{% set cx_d = inicio_x + nd.semestre * (col_ancho + col_separacion) + col_ancho / 2 %}
+{% set cy_d = inicio_y + fila_d * nodo_separacion %}
+{% set radio_f = radio_scale | scale(nf.creditos) %}
+{% set radio_d = radio_scale | scale(nd.creditos) %}
+
+{% if enlace.tipo == "requisito" %}
+  <line id="enlace-{{ loop.index }}"
+        data-fuente="{{ enlace.fuente }}" data-destino="{{ enlace.destino }}"
+        x1="{{ cx_f + radio_f }}" y1="{{ cy_f }}"
+        x2="{{ cx_d - radio_d }}" y2="{{ cy_d }}"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+{% else %}
+  <line id="enlace-{{ loop.index }}"
+        data-fuente="{{ enlace.fuente }}" data-destino="{{ enlace.destino }}"
+        x1="{{ cx_f + radio_f }}" y1="{{ cy_f }}"
+        x2="{{ cx_d - radio_d }}" y2="{{ cy_d }}"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+{% endif %}
+{% endfor %}
+
+  <!-- =====================================================
+       NODOS (cursos)
+  ====================================================== -->
+{% for nodo in nodos %}
+{% set mismos_semestre = nodos | selectattr("semestre", "equalto", nodo.semestre) %}
+{% set fila = 0 %}
+{% set ya_encontrado = 0 %}
+{% for m in mismos_semestre %}
+{% if m.sigla == nodo.sigla %}{% set ya_encontrado = 1 %}
+{% else %}{% if ya_encontrado == 0 %}{% set fila = fila + 1 %}{% endif %}
+{% endif %}
+{% endfor %}
+
+{% set cx = inicio_x + nodo.semestre * (col_ancho + col_separacion) + col_ancho / 2 %}
+{% set cy = inicio_y + fila * nodo_separacion %}
+{% set color = color_scale | scale(nodo.area) %}
+{% set radio = radio_scale | scale(nodo.creditos) %}
+{% set borde = borde_scale | scale(nodo.horas) %}
+
+  <circle id="circulo-{{ loop.index }}"
+          href="#nodo-{{ loop.index }}"
+          cx="{{ cx }}" cy="{{ cy }}"
+          r="{{ radio }}"
+          fill="{{ color }}" stroke="white" stroke-width="{{ borde }}"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-{{ loop.index }}"
+        href="#nodo-{{ loop.index }}"
+        x="{{ cx }}" y="{{ cy + 1 }}"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    {{ nodo.sigla }}
+  </text>
+
+  <text id="texto-{{ loop.index }}"
+        href="#nodo-{{ loop.index }}"
+        x="{{ cx }}" y="{{ cy + radio + 12 }}"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    {{ nodo.creditos }}cr / {{ nodo.horas }}h
+  </text>
+
+{% endfor %}
+
+</svg>

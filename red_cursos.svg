@@ -1,0 +1,2871 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:v="https://odviz.org/1.0/"
+     width="2550.0" height="995" viewBox="0 0 2550.0 995">
+
+  <metadata>
+    <v:table name="cursos"
+             description="Red de cursos generada a partir del plan de estudios"
+             visualization="chart"
+             columns="id,nombre,sigla,semestre,creditos,horas,area"
+             primaryKey="id">
+      <v:row id="nodo-0" hrefs="circulo-0,texto-0,sigla-0">
+        0,Examen Diagnóstico,CI0200,0,0,0,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-1" hrefs="circulo-1,texto-1,sigla-1">
+        1,Inglés Básico,CI0202,0,2,3,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-2" hrefs="circulo-2,texto-2,sigla-2">
+        2,Comunicación Escrita,CI1106,1,2,6,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-3" hrefs="circulo-3,texto-3,sigla-3">
+        3,Inglés I,CI1230,1,2,6,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-4" hrefs="circulo-4,texto-4,sigla-4">
+        4,Introducción a la Técnica, Ciencia y Tecnología,CS1502,1,1,2,Formación Humanística
+      </v:row>
+      <v:row id="nodo-5" hrefs="circulo-5,texto-5,sigla-5">
+        5,Matemática General,MA0101,1,2,5,Matemáticas
+      </v:row>
+      <v:row id="nodo-6" hrefs="circulo-6,texto-6,sigla-6">
+        6,Dibujo Técnico,MI2101,1,3,9,Ingeniería Mecánica
+      </v:row>
+      <v:row id="nodo-7" hrefs="circulo-7,texto-7,sigla-7">
+        7,Laboratorio de Química Básica I,QU1102,1,1,2,Química
+      </v:row>
+      <v:row id="nodo-8" hrefs="circulo-8,texto-8,sigla-8">
+        8,Química Básica I,QU1106,1,3,4,Química
+      </v:row>
+      <v:row id="nodo-9" hrefs="circulo-9,texto-9,sigla-9">
+        9,Actividad Cultural I,SE1100,1,0,2,Deportiva y Cultural
+      </v:row>
+      <v:row id="nodo-10" hrefs="circulo-10,texto-10,sigla-10">
+        10,Actividad Deportiva I,SE1200,1,0,2,Deportiva y Cultural
+      </v:row>
+      <v:row id="nodo-11" hrefs="circulo-11,texto-11,sigla-11">
+        11,Comunicación Oral,CI1107,2,1,3,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-12" hrefs="circulo-12,texto-12,sigla-12">
+        12,Inglés II,CI1231,2,2,3,Ciencias del Lenguaje
+      </v:row>
+      <v:row id="nodo-13" hrefs="circulo-13,texto-13,sigla-13">
+        13,Centros de Formación Humanística,FH1000,2,0,2,Formación Humanística
+      </v:row>
+      <v:row id="nodo-14" hrefs="circulo-14,texto-14,sigla-14">
+        14,Física General I,FI1101,2,3,4,Física
+      </v:row>
+      <v:row id="nodo-15" hrefs="circulo-15,texto-15,sigla-15">
+        15,Laboratorio Física General I,FI1201,2,1,2,Física
+      </v:row>
+      <v:row id="nodo-16" hrefs="circulo-16,texto-16,sigla-16">
+        16,Cálculo Diferencial e Integral,MA1102,2,4,5,Matemáticas
+      </v:row>
+      <v:row id="nodo-17" hrefs="circulo-17,texto-17,sigla-17">
+        17,Costos Industriales I,PI3501,2,3,3,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-18" hrefs="circulo-18,texto-18,sigla-18">
+        18,Laboratorio de Química Básica II,QU1104,2,1,2,Química
+      </v:row>
+      <v:row id="nodo-19" hrefs="circulo-19,texto-19,sigla-19">
+        19,Química Básica II,QU1107,2,3,4,Química
+      </v:row>
+      <v:row id="nodo-20" hrefs="circulo-20,texto-20,sigla-20">
+        20,Elementos de Computación,CA2125,3,3,4,Computación
+      </v:row>
+      <v:row id="nodo-21" hrefs="circulo-21,texto-21,sigla-21">
+        21,Ambiente Humano,CS2101,3,2,6,Formación Humanística
+      </v:row>
+      <v:row id="nodo-22" hrefs="circulo-22,texto-22,sigla-22">
+        22,Física General II,FI1102,3,3,4,Física
+      </v:row>
+      <v:row id="nodo-23" hrefs="circulo-23,texto-23,sigla-23">
+        23,Laboratorio Física General II,FI1202,3,1,2,Física
+      </v:row>
+      <v:row id="nodo-24" hrefs="circulo-24,texto-24,sigla-24">
+        24,Cálculo y Álgebra Lineal,MA1103,3,4,4,Matemáticas
+      </v:row>
+      <v:row id="nodo-25" hrefs="circulo-25,texto-25,sigla-25">
+        25,Costos Industriales II,PI3502,3,3,3,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-26" hrefs="circulo-26,texto-26,sigla-26">
+        26,Actividad Cultural-Deportiva,SE1400,3,0,2,Deportiva y Cultural
+      </v:row>
+      <v:row id="nodo-27" hrefs="circulo-27,texto-27,sigla-27">
+        27,Relaciones Laborales,CS2303,4,2,6,Formación Humanística
+      </v:row>
+      <v:row id="nodo-28" hrefs="circulo-28,texto-28,sigla-28">
+        28,Física General III,FI2103,4,3,4,Física
+      </v:row>
+      <v:row id="nodo-29" hrefs="circulo-29,texto-29,sigla-29">
+        29,Cálculo Superior,MA2104,4,4,4,Matemáticas
+      </v:row>
+      <v:row id="nodo-30" hrefs="circulo-30,texto-30,sigla-30">
+        30,Estática,MI2109,4,3,9,Ingeniería Mecánica
+      </v:row>
+      <v:row id="nodo-31" hrefs="circulo-31,texto-31,sigla-31">
+        31,Estudio del Trabajo I,PI2304,4,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-32" hrefs="circulo-32,texto-32,sigla-32">
+        32,Probabilidad y Estadística I,PI2610,4,3,4,Matemáticas
+      </v:row>
+      <v:row id="nodo-33" hrefs="circulo-33,texto-33,sigla-33">
+        33,Seminario de Ética para Ingeniería,CS3404,5,2,5,Formación Humanística
+      </v:row>
+      <v:row id="nodo-34" hrefs="circulo-34,texto-34,sigla-34">
+        34,Ecuaciones Diferenciales,MA2105,5,4,4,Matemáticas
+      </v:row>
+      <v:row id="nodo-35" hrefs="circulo-35,texto-35,sigla-35">
+        35,Máquinas y Equipos,MI3138,5,3,4,Ingeniería Mecánica
+      </v:row>
+      <v:row id="nodo-36" hrefs="circulo-36,texto-36,sigla-36">
+        36,Estudio del Trabajo II,PI3308,5,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-37" hrefs="circulo-37,texto-37,sigla-37">
+        37,Computación Industrial,PI3407,5,3,3,Computación
+      </v:row>
+      <v:row id="nodo-38" hrefs="circulo-38,texto-38,sigla-38">
+        38,Probabilidad y Estadística II,PI3612,5,3,9,Matemáticas
+      </v:row>
+      <v:row id="nodo-39" hrefs="circulo-39,texto-39,sigla-39">
+        39,Métodos Numéricos para Ingeniería,CM3207,6,3,4,Computación
+      </v:row>
+      <v:row id="nodo-40" hrefs="circulo-40,texto-40,sigla-40">
+        40,Ciencias de los Materiales,ME2208,6,3,3,Ingeniería Mecánica
+      </v:row>
+      <v:row id="nodo-41" hrefs="circulo-41,texto-41,sigla-41">
+        41,Logística y Administración de la Cadena de Abastecimiento,PI3206,6,3,3,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-42" hrefs="circulo-42,texto-42,sigla-42">
+        42,Sistema de Información,PI3403,6,3,3,Computación
+      </v:row>
+      <v:row id="nodo-43" hrefs="circulo-43,texto-43,sigla-43">
+        43,Dirección de Personal,PI3512,6,3,4,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-44" hrefs="circulo-44,texto-44,sigla-44">
+        44,Investigación de Operaciones I,PI3603,6,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-45" hrefs="circulo-45,texto-45,sigla-45">
+        45,Control de Producción,PI4303,7,4,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-46" hrefs="circulo-46,texto-46,sigla-46">
+        46,Metrología y Normalización,PI4306,7,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-47" hrefs="circulo-47,texto-47,sigla-47">
+        47,Control de Calidad,PI4307,7,4,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-48" hrefs="circulo-48,texto-48,sigla-48">
+        48,Planeación y Diseño de Instalaciones,PI4309,7,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-49" hrefs="circulo-49,texto-49,sigla-49">
+        49,Análisis Económico,PI4505,7,3,4,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-50" hrefs="circulo-50,texto-50,sigla-50">
+        50,Seminario de Estudios Costarricenses,CS4402,8,2,3,Formación Humanística
+      </v:row>
+      <v:row id="nodo-51" hrefs="circulo-51,texto-51,sigla-51">
+        51,Electiva I,PI4308,8,3,3,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-52" hrefs="circulo-52,texto-52,sigla-52">
+        52,Administración de Proyectos,PI4802,8,3,4,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-53" hrefs="circulo-53,texto-53,sigla-53">
+        53,Gestión de la Innovación,PI4803,8,3,4,Gestión Empresarial
+      </v:row>
+      <v:row id="nodo-54" hrefs="circulo-54,texto-54,sigla-54">
+        54,Ingeniería de la Confiabilidad,PI5707,8,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-55" hrefs="circulo-55,texto-55,sigla-55">
+        55,Seguridad y Salud Ocupacional,SO4604,8,3,3,Salud Ocupacional
+      </v:row>
+      <v:row id="nodo-56" hrefs="circulo-56,texto-56,sigla-56">
+        56,Diseño de Experimentos,PI5302,9,4,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-57" hrefs="circulo-57,texto-57,sigla-57">
+        57,Electiva II,PI5303,9,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-58" hrefs="circulo-58,texto-58,sigla-58">
+        58,Simulación Industrial,PI5401,9,4,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-59" hrefs="circulo-59,texto-59,sigla-59">
+        59,Automatización de Manufactura,PI5402,9,4,3,Ingeniería Mecánica
+      </v:row>
+      <v:row id="nodo-60" hrefs="circulo-60,texto-60,sigla-60">
+        60,Diagnóstico Industrial,PI5601,9,3,4,Ingeniería de Producción
+      </v:row>
+      <v:row id="nodo-61" hrefs="circulo-61,texto-61,sigla-61">
+        61,Proyecto de Graduación,PI5901,10,12,40,Ingeniería de Producción
+      </v:row>
+    </v:table>
+  </metadata>
+
+  <defs>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.25"/>
+    </filter>
+    <marker id="flecha-requisito" markerWidth="10" markerHeight="7"
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555"/>
+    </marker>
+    <marker id="flecha-correquisito" markerWidth="10" markerHeight="7"
+            refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e67e22"/>
+    </marker>
+  </defs>
+
+  <!-- FONDO -->
+  <rect width="2550.0" height="995" fill="#f8f9fa"/>
+
+  <!-- TÍTULO -->
+  <text x="1275.0" y="30" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2c3e50">
+    Red de Cursos del Plan de Estudios
+  </text>
+
+  <!-- =====================================================
+       LEYENDA — separada del área de nodos, en el lado
+       izquierdo, debajo del título
+  ====================================================== -->
+  <rect x="5" y="45" width="190" height="276"
+        fill="white" rx="6" stroke="#dee2e6" stroke-width="1"/>
+
+  <text x="15" y="62" font-family="Arial,sans-serif" font-size="11"
+        font-weight="bold" fill="#2c3e50">ÁREAS:</text>
+  <circle cx="22" cy="59" r="6"
+          fill="#3498db"/>
+  <text x="34" y="63" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Ciencias del Lenguaje</text>
+  <circle cx="22" cy="75" r="6"
+          fill="#9b59b6"/>
+  <text x="34" y="79" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Formación Humanística</text>
+  <circle cx="22" cy="91" r="6"
+          fill="#1abc9c"/>
+  <text x="34" y="95" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Matemáticas</text>
+  <circle cx="22" cy="107" r="6"
+          fill="#e74c3c"/>
+  <text x="34" y="111" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Ingeniería Mecánica</text>
+  <circle cx="22" cy="123" r="6"
+          fill="#e67e22"/>
+  <text x="34" y="127" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Química</text>
+  <circle cx="22" cy="139" r="6"
+          fill="#f1c40f"/>
+  <text x="34" y="143" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Deportiva y Cultural</text>
+  <circle cx="22" cy="155" r="6"
+          fill="#27ae60"/>
+  <text x="34" y="159" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Física</text>
+  <circle cx="22" cy="171" r="6"
+          fill="#16a085"/>
+  <text x="34" y="175" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Gestión Empresarial</text>
+  <circle cx="22" cy="187" r="6"
+          fill="#2980b9"/>
+  <text x="34" y="191" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Computación</text>
+  <circle cx="22" cy="203" r="6"
+          fill="#8e44ad"/>
+  <text x="34" y="207" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Ingeniería de Producción</text>
+  <circle cx="22" cy="219" r="6"
+          fill="#c0392b"/>
+  <text x="34" y="223" font-size="10"
+        font-family="Arial,sans-serif" fill="#2c3e50">Salud Ocupacional</text>
+
+  <line x1="10" y1="259" x2="185" y2="259"
+        stroke="#dee2e6" stroke-width="1"/>
+
+  <line x1="15" y1="269" x2="45" y2="269"
+        stroke="#555" stroke-width="1.5" marker-end="url(#flecha-requisito)"/>
+  <text x="50" y="273" font-size="10" font-family="Arial,sans-serif" fill="#2c3e50">Requisito</text>
+
+  <line x1="15" y1="285" x2="45" y2="285"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)"/>
+  <text x="50" y="289" font-size="10" font-family="Arial,sans-serif" fill="#2c3e50">Correquisito</text>
+
+  <text x="15" y="305" font-size="9" font-family="Arial,sans-serif" fill="#7f8c8d">Tamaño = créditos</text>
+  <text x="15" y="317" font-size="9" font-family="Arial,sans-serif" fill="#7f8c8d">Borde = horas</text>
+
+  <!-- =====================================================
+       CABECERAS Y SEPARADORES DE SEMESTRE
+  ====================================================== -->
+  <text x="300.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 0
+  </text>
+  <line x1="220" y1="60"
+        x2="380" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="300.0" y1="62"
+        x2="300.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="510.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 1
+  </text>
+  <line x1="430" y1="60"
+        x2="590" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="510.0" y1="62"
+        x2="510.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="720.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 2
+  </text>
+  <line x1="640" y1="60"
+        x2="800" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="720.0" y1="62"
+        x2="720.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="930.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 3
+  </text>
+  <line x1="850" y1="60"
+        x2="1010" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="930.0" y1="62"
+        x2="930.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="1140.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 4
+  </text>
+  <line x1="1060" y1="60"
+        x2="1220" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="1140.0" y1="62"
+        x2="1140.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="1350.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 5
+  </text>
+  <line x1="1270" y1="60"
+        x2="1430" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="1350.0" y1="62"
+        x2="1350.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="1560.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 6
+  </text>
+  <line x1="1480" y1="60"
+        x2="1640" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="1560.0" y1="62"
+        x2="1560.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="1770.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 7
+  </text>
+  <line x1="1690" y1="60"
+        x2="1850" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="1770.0" y1="62"
+        x2="1770.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="1980.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 8
+  </text>
+  <line x1="1900" y1="60"
+        x2="2060" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="1980.0" y1="62"
+        x2="1980.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="2190.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 9
+  </text>
+  <line x1="2110" y1="60"
+        x2="2270" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="2190.0" y1="62"
+        x2="2190.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="2400.0" y="55"
+        text-anchor="middle" font-family="Arial,sans-serif"
+        font-size="12" font-weight="bold" fill="#34495e">
+    Semestre 10
+  </text>
+  <line x1="2320" y1="60"
+        x2="2480" y2="60"
+        stroke="#bdc3c7" stroke-width="1"/>
+  <line x1="2400.0" y1="62"
+        x2="2400.0" y2="985"
+        stroke="#dee2e6" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- =====================================================
+       ENLACES
+       El cy de cada nodo = inicio_y + fila * nodo_separacion
+       donde fila = posición del nodo dentro de su semestre
+       (contando desde 0 los nodos con ese semestre en el
+       arreglo nodos[], en orden de aparición).
+       Lo calculamos igual que en la sección NODOS.
+  ====================================================== -->
+
+
+
+
+  <line id="enlace-0"
+        data-fuente="CI0200" data-destino="CI1230"
+        x1="312.0" y1="100"
+        x2="494.6666666666667" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-1"
+        data-fuente="CI0202" data-destino="CI1230"
+        x1="315.3333333333333" y1="195"
+        x2="494.6666666666667" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-2"
+        data-fuente="CI1107" data-destino="CS2101"
+        x1="733.6666666666666" y1="100"
+        x2="914.6666666666666" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-3"
+        data-fuente="CI1230" data-destino="CI1231"
+        x1="525.3333333333334" y1="195"
+        x2="704.6666666666666" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-4"
+        data-fuente="CI1231" data-destino="PI3407"
+        x1="735.3333333333334" y1="195"
+        x2="1333.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-5"
+        data-fuente="CS1502" data-destino="PI3501"
+        x1="523.6666666666666" y1="290"
+        x2="703.0" y2="670"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-6"
+        data-fuente="CS2101" data-destino="CS2303"
+        x1="945.3333333333334" y1="195"
+        x2="1124.6666666666667" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-7"
+        data-fuente="CS2101" data-destino="CS3404"
+        x1="945.3333333333334" y1="195"
+        x2="1334.6666666666667" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-8"
+        data-fuente="CS2303" data-destino="PI3512"
+        x1="1155.3333333333333" y1="100"
+        x2="1543.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-9"
+        data-fuente="CS3404" data-destino="CS4402"
+        x1="1365.3333333333333" y1="100"
+        x2="1964.6666666666667" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-10"
+        data-fuente="CS4402" data-destino="PI5901"
+        x1="1995.3333333333333" y1="100"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-11"
+        data-fuente="CA2125" data-destino="PI2610"
+        x1="947.0" y1="100"
+        x2="1123.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-12"
+        data-fuente="CA2125" data-destino="PI3407"
+        x1="947.0" y1="100"
+        x2="1333.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-13"
+        data-fuente="FI1101" data-destino="FI1102"
+        x1="737.0" y1="385"
+        x2="913.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-14"
+        data-fuente="FI1101" data-destino="FI2103"
+        x1="737.0" y1="385"
+        x2="1123.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-15"
+        data-fuente="FI1101" data-destino="MI2109"
+        x1="737.0" y1="385"
+        x2="1123.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-16"
+        data-fuente="FI1201" data-destino="FI1102"
+        x1="733.6666666666666" y1="480"
+        x2="913.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-17"
+        data-fuente="FI1201" data-destino="FI1202"
+        x1="733.6666666666666" y1="480"
+        x2="916.3333333333334" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-18"
+        data-fuente="FI1201" data-destino="MI2109"
+        x1="733.6666666666666" y1="480"
+        x2="1123.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-19"
+        data-fuente="FI1102" data-destino="ME2208"
+        x1="947.0" y1="290"
+        x2="1543.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-20"
+        data-fuente="MA0101" data-destino="MA1102"
+        x1="525.3333333333334" y1="385"
+        x2="701.3333333333334" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-21"
+        data-fuente="MA0101" data-destino="PI3501"
+        x1="525.3333333333334" y1="385"
+        x2="703.0" y2="670"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-22"
+        data-fuente="MA1102" data-destino="FI1102"
+        x1="738.6666666666666" y1="575"
+        x2="913.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-23"
+        data-fuente="MA1102" data-destino="FI2103"
+        x1="738.6666666666666" y1="575"
+        x2="1123.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-24"
+        data-fuente="MA1102" data-destino="MA1103"
+        x1="738.6666666666666" y1="575"
+        x2="911.3333333333334" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-25"
+        data-fuente="MA1102" data-destino="PI2610"
+        x1="738.6666666666666" y1="575"
+        x2="1123.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-26"
+        data-fuente="MA1103" data-destino="MA2104"
+        x1="948.6666666666666" y1="480"
+        x2="1121.3333333333333" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-27"
+        data-fuente="MA1103" data-destino="MA2105"
+        x1="948.6666666666666" y1="480"
+        x2="1331.3333333333333" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-28"
+        data-fuente="MA1103" data-destino="PI3612"
+        x1="948.6666666666666" y1="480"
+        x2="1333.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-29"
+        data-fuente="MA2105" data-destino="CM3207"
+        x1="1368.6666666666667" y1="195"
+        x2="1543.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-30"
+        data-fuente="MA2105" data-destino="PI3603"
+        x1="1368.6666666666667" y1="195"
+        x2="1543.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-31"
+        data-fuente="MI2101" data-destino="PI2304"
+        x1="527.0" y1="480"
+        x2="1123.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-32"
+        data-fuente="MI2109" data-destino="MI3138"
+        x1="1157.0" y1="385"
+        x2="1333.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-33"
+        data-fuente="MI3138" data-destino="PI5402"
+        x1="1367.0" y1="290"
+        x2="2171.3333333333335" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-34"
+        data-fuente="ME2208" data-destino="ME2208"
+        x1="1577.0" y1="195"
+        x2="1543.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-35"
+        data-fuente="PI2304" data-destino="PI3308"
+        x1="1157.0" y1="480"
+        x2="1333.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-36"
+        data-fuente="PI2610" data-destino="PI3612"
+        x1="1157.0" y1="575"
+        x2="1333.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-37"
+        data-fuente="PI3206" data-destino="PI4303"
+        x1="1577.0" y1="290"
+        x2="1751.3333333333333" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-38"
+        data-fuente="PI3206" data-destino="PI5401"
+        x1="1577.0" y1="290"
+        x2="2171.3333333333335" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-39"
+        data-fuente="PI3308" data-destino="PI3512"
+        x1="1367.0" y1="385"
+        x2="1543.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-40"
+        data-fuente="PI3308" data-destino="PI4306"
+        x1="1367.0" y1="385"
+        x2="1753.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-41"
+        data-fuente="PI3308" data-destino="PI4309"
+        x1="1367.0" y1="385"
+        x2="1753.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-42"
+        data-fuente="PI3308" data-destino="PI4505"
+        x1="1367.0" y1="385"
+        x2="1753.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-43"
+        data-fuente="PI3308" data-destino="SO4604"
+        x1="1367.0" y1="385"
+        x2="1963.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-44"
+        data-fuente="PI3407" data-destino="CM3207"
+        x1="1367.0" y1="480"
+        x2="1543.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-45"
+        data-fuente="PI3407" data-destino="PI3403"
+        x1="1367.0" y1="480"
+        x2="1543.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-46"
+        data-fuente="PI3501" data-destino="PI2304"
+        x1="737.0" y1="670"
+        x2="1123.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-47"
+        data-fuente="PI3501" data-destino="PI3502"
+        x1="737.0" y1="670"
+        x2="913.0" y2="575"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-48"
+        data-fuente="PI3502" data-destino="PI4505"
+        x1="947.0" y1="575"
+        x2="1753.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-49"
+        data-fuente="PI3512" data-destino="PI4803"
+        x1="1577.0" y1="480"
+        x2="1963.0" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-50"
+        data-fuente="PI3603" data-destino="PI4303"
+        x1="1577.0" y1="575"
+        x2="1751.3333333333333" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-51"
+        data-fuente="PI3612" data-destino="PI3206"
+        x1="1367.0" y1="575"
+        x2="1543.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-52"
+        data-fuente="PI3612" data-destino="PI4307"
+        x1="1367.0" y1="575"
+        x2="1751.3333333333333" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-53"
+        data-fuente="PI4303" data-destino="PI4802"
+        x1="1788.6666666666667" y1="100"
+        x2="1963.0" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-54"
+        data-fuente="PI4303" data-destino="PI4308"
+        x1="1788.6666666666667" y1="100"
+        x2="1963.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-55"
+        data-fuente="PI4303" data-destino="PI5601"
+        x1="1788.6666666666667" y1="100"
+        x2="2173.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-56"
+        data-fuente="PI4306" data-destino="PI5402"
+        x1="1787.0" y1="195"
+        x2="2171.3333333333335" y2="385"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-57"
+        data-fuente="PI4307" data-destino="PI4308"
+        x1="1788.6666666666667" y1="290"
+        x2="1963.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-58"
+        data-fuente="PI4307" data-destino="PI5707"
+        x1="1788.6666666666667" y1="290"
+        x2="1963.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-59"
+        data-fuente="PI4308" data-destino="PI5303"
+        x1="1997.0" y1="195"
+        x2="2173.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-60"
+        data-fuente="PI4308" data-destino="PI5901"
+        x1="1997.0" y1="195"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-61"
+        data-fuente="PI4802" data-destino="PI5601"
+        x1="1997.0" y1="290"
+        x2="2173.0" y2="480"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-62"
+        data-fuente="PI4802" data-destino="PI5901"
+        x1="1997.0" y1="290"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-63"
+        data-fuente="PI5302" data-destino="PI5901"
+        x1="2208.6666666666665" y1="100"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-64"
+        data-fuente="PI5303" data-destino="PI5901"
+        x1="2207.0" y1="195"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-65"
+        data-fuente="PI5401" data-destino="PI5901"
+        x1="2208.6666666666665" y1="290"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-66"
+        data-fuente="PI5402" data-destino="PI5901"
+        x1="2208.6666666666665" y1="385"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-67"
+        data-fuente="PI5601" data-destino="PI5901"
+        x1="2207.0" y1="480"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-68"
+        data-fuente="PI5707" data-destino="PI5302"
+        x1="1997.0" y1="480"
+        x2="2171.3333333333335" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-69"
+        data-fuente="PI5707" data-destino="PI5401"
+        x1="1997.0" y1="480"
+        x2="2171.3333333333335" y2="290"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-70"
+        data-fuente="SO4604" data-destino="PI5901"
+        x1="1997.0" y1="575"
+        x2="2368.0" y2="100"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-71"
+        data-fuente="QU1102" data-destino="QU1107"
+        x1="523.6666666666666" y1="575"
+        x2="703.0" y2="860"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-72"
+        data-fuente="QU1106" data-destino="QU1107"
+        x1="527.0" y1="670"
+        x2="703.0" y2="860"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-73"
+        data-fuente="QU1107" data-destino="ME2208"
+        x1="737.0" y1="860"
+        x2="1543.0" y2="195"
+        stroke="#555" stroke-width="1.5"
+        marker-end="url(#flecha-requisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-74"
+        data-fuente="QU1102" data-destino="QU1106"
+        x1="523.6666666666666" y1="575"
+        x2="493.0" y2="670"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-75"
+        data-fuente="QU1107" data-destino="QU1104"
+        x1="737.0" y1="860"
+        x2="706.3333333333334" y2="765"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-76"
+        data-fuente="FI1101" data-destino="FI1201"
+        x1="737.0" y1="385"
+        x2="706.3333333333334" y2="480"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-77"
+        data-fuente="FI1102" data-destino="FI1202"
+        x1="947.0" y1="290"
+        x2="916.3333333333334" y2="385"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-78"
+        data-fuente="MA1102" data-destino="FI1101"
+        x1="738.6666666666666" y1="575"
+        x2="703.0" y2="385"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-79"
+        data-fuente="PI2610" data-destino="PI2304"
+        x1="1157.0" y1="575"
+        x2="1123.0" y2="480"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-80"
+        data-fuente="PI3603" data-destino="PI3206"
+        x1="1577.0" y1="575"
+        x2="1543.0" y2="290"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+
+
+
+  <line id="enlace-81"
+        data-fuente="PI4307" data-destino="PI4306"
+        x1="1788.6666666666667" y1="290"
+        x2="1753.0" y2="195"
+        stroke="#e67e22" stroke-width="1.5" stroke-dasharray="5,3"
+        marker-end="url(#flecha-correquisito)" opacity="0.7"/>
+
+  <!-- =====================================================
+       NODOS (cursos)
+  ====================================================== -->
+
+
+  <circle id="circulo-0"
+          href="#nodo-0"
+          cx="300.0" cy="100"
+          r="12.0"
+          fill="#3498db" stroke="white" stroke-width="1.0"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-0"
+        href="#nodo-0"
+        x="300.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI0200
+  </text>
+
+  <text id="texto-0"
+        href="#nodo-0"
+        x="300.0" y="124.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    0cr / 0h
+  </text>
+
+
+
+  <circle id="circulo-1"
+          href="#nodo-1"
+          cx="300.0" cy="195"
+          r="15.333333333333332"
+          fill="#3498db" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-1"
+        href="#nodo-1"
+        x="300.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI0202
+  </text>
+
+  <text id="texto-1"
+        href="#nodo-1"
+        x="300.0" y="222.33333333333334"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-2"
+          href="#nodo-2"
+          cx="510.0" cy="100"
+          r="15.333333333333332"
+          fill="#3498db" stroke="white" stroke-width="1.45"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-2"
+        href="#nodo-2"
+        x="510.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI1106
+  </text>
+
+  <text id="texto-2"
+        href="#nodo-2"
+        x="510.0" y="127.33333333333333"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 6h
+  </text>
+
+
+
+  <circle id="circulo-3"
+          href="#nodo-3"
+          cx="510.0" cy="195"
+          r="15.333333333333332"
+          fill="#3498db" stroke="white" stroke-width="1.45"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-3"
+        href="#nodo-3"
+        x="510.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI1230
+  </text>
+
+  <text id="texto-3"
+        href="#nodo-3"
+        x="510.0" y="222.33333333333334"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 6h
+  </text>
+
+
+
+  <circle id="circulo-4"
+          href="#nodo-4"
+          cx="510.0" cy="290"
+          r="13.666666666666666"
+          fill="#9b59b6" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-4"
+        href="#nodo-4"
+        x="510.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CS1502
+  </text>
+
+  <text id="texto-4"
+        href="#nodo-4"
+        x="510.0" y="315.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-5"
+          href="#nodo-5"
+          cx="510.0" cy="385"
+          r="15.333333333333332"
+          fill="#1abc9c" stroke="white" stroke-width="1.375"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-5"
+        href="#nodo-5"
+        x="510.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MA0101
+  </text>
+
+  <text id="texto-5"
+        href="#nodo-5"
+        x="510.0" y="412.3333333333333"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 5h
+  </text>
+
+
+
+  <circle id="circulo-6"
+          href="#nodo-6"
+          cx="510.0" cy="480"
+          r="17.0"
+          fill="#e74c3c" stroke="white" stroke-width="1.675"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-6"
+        href="#nodo-6"
+        x="510.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MI2101
+  </text>
+
+  <text id="texto-6"
+        href="#nodo-6"
+        x="510.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 9h
+  </text>
+
+
+
+  <circle id="circulo-7"
+          href="#nodo-7"
+          cx="510.0" cy="575"
+          r="13.666666666666666"
+          fill="#e67e22" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-7"
+        href="#nodo-7"
+        x="510.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    QU1102
+  </text>
+
+  <text id="texto-7"
+        href="#nodo-7"
+        x="510.0" y="600.6666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-8"
+          href="#nodo-8"
+          cx="510.0" cy="670"
+          r="17.0"
+          fill="#e67e22" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-8"
+        href="#nodo-8"
+        x="510.0" y="671"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    QU1106
+  </text>
+
+  <text id="texto-8"
+        href="#nodo-8"
+        x="510.0" y="699.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-9"
+          href="#nodo-9"
+          cx="510.0" cy="765"
+          r="12.0"
+          fill="#f1c40f" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-9"
+        href="#nodo-9"
+        x="510.0" y="766"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    SE1100
+  </text>
+
+  <text id="texto-9"
+        href="#nodo-9"
+        x="510.0" y="789.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    0cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-10"
+          href="#nodo-10"
+          cx="510.0" cy="860"
+          r="12.0"
+          fill="#f1c40f" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-10"
+        href="#nodo-10"
+        x="510.0" y="861"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    SE1200
+  </text>
+
+  <text id="texto-10"
+        href="#nodo-10"
+        x="510.0" y="884.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    0cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-11"
+          href="#nodo-11"
+          cx="720.0" cy="100"
+          r="13.666666666666666"
+          fill="#3498db" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-11"
+        href="#nodo-11"
+        x="720.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI1107
+  </text>
+
+  <text id="texto-11"
+        href="#nodo-11"
+        x="720.0" y="125.66666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-12"
+          href="#nodo-12"
+          cx="720.0" cy="195"
+          r="15.333333333333332"
+          fill="#3498db" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-12"
+        href="#nodo-12"
+        x="720.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CI1231
+  </text>
+
+  <text id="texto-12"
+        href="#nodo-12"
+        x="720.0" y="222.33333333333334"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-13"
+          href="#nodo-13"
+          cx="720.0" cy="290"
+          r="12.0"
+          fill="#9b59b6" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-13"
+        href="#nodo-13"
+        x="720.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FH1000
+  </text>
+
+  <text id="texto-13"
+        href="#nodo-13"
+        x="720.0" y="314.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    0cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-14"
+          href="#nodo-14"
+          cx="720.0" cy="385"
+          r="17.0"
+          fill="#27ae60" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-14"
+        href="#nodo-14"
+        x="720.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FI1101
+  </text>
+
+  <text id="texto-14"
+        href="#nodo-14"
+        x="720.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-15"
+          href="#nodo-15"
+          cx="720.0" cy="480"
+          r="13.666666666666666"
+          fill="#27ae60" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-15"
+        href="#nodo-15"
+        x="720.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FI1201
+  </text>
+
+  <text id="texto-15"
+        href="#nodo-15"
+        x="720.0" y="505.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-16"
+          href="#nodo-16"
+          cx="720.0" cy="575"
+          r="18.666666666666664"
+          fill="#1abc9c" stroke="white" stroke-width="1.375"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-16"
+        href="#nodo-16"
+        x="720.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MA1102
+  </text>
+
+  <text id="texto-16"
+        href="#nodo-16"
+        x="720.0" y="605.6666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 5h
+  </text>
+
+
+
+  <circle id="circulo-17"
+          href="#nodo-17"
+          cx="720.0" cy="670"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-17"
+        href="#nodo-17"
+        x="720.0" y="671"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3501
+  </text>
+
+  <text id="texto-17"
+        href="#nodo-17"
+        x="720.0" y="699.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-18"
+          href="#nodo-18"
+          cx="720.0" cy="765"
+          r="13.666666666666666"
+          fill="#e67e22" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-18"
+        href="#nodo-18"
+        x="720.0" y="766"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    QU1104
+  </text>
+
+  <text id="texto-18"
+        href="#nodo-18"
+        x="720.0" y="790.6666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-19"
+          href="#nodo-19"
+          cx="720.0" cy="860"
+          r="17.0"
+          fill="#e67e22" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-19"
+        href="#nodo-19"
+        x="720.0" y="861"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    QU1107
+  </text>
+
+  <text id="texto-19"
+        href="#nodo-19"
+        x="720.0" y="889.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-20"
+          href="#nodo-20"
+          cx="930.0" cy="100"
+          r="17.0"
+          fill="#2980b9" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-20"
+        href="#nodo-20"
+        x="930.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CA2125
+  </text>
+
+  <text id="texto-20"
+        href="#nodo-20"
+        x="930.0" y="129.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-21"
+          href="#nodo-21"
+          cx="930.0" cy="195"
+          r="15.333333333333332"
+          fill="#9b59b6" stroke="white" stroke-width="1.45"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-21"
+        href="#nodo-21"
+        x="930.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CS2101
+  </text>
+
+  <text id="texto-21"
+        href="#nodo-21"
+        x="930.0" y="222.33333333333334"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 6h
+  </text>
+
+
+
+  <circle id="circulo-22"
+          href="#nodo-22"
+          cx="930.0" cy="290"
+          r="17.0"
+          fill="#27ae60" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-22"
+        href="#nodo-22"
+        x="930.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FI1102
+  </text>
+
+  <text id="texto-22"
+        href="#nodo-22"
+        x="930.0" y="319.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-23"
+          href="#nodo-23"
+          cx="930.0" cy="385"
+          r="13.666666666666666"
+          fill="#27ae60" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-23"
+        href="#nodo-23"
+        x="930.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FI1202
+  </text>
+
+  <text id="texto-23"
+        href="#nodo-23"
+        x="930.0" y="410.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    1cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-24"
+          href="#nodo-24"
+          cx="930.0" cy="480"
+          r="18.666666666666664"
+          fill="#1abc9c" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-24"
+        href="#nodo-24"
+        x="930.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MA1103
+  </text>
+
+  <text id="texto-24"
+        href="#nodo-24"
+        x="930.0" y="510.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-25"
+          href="#nodo-25"
+          cx="930.0" cy="575"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-25"
+        href="#nodo-25"
+        x="930.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3502
+  </text>
+
+  <text id="texto-25"
+        href="#nodo-25"
+        x="930.0" y="604.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-26"
+          href="#nodo-26"
+          cx="930.0" cy="670"
+          r="12.0"
+          fill="#f1c40f" stroke="white" stroke-width="1.15"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-26"
+        href="#nodo-26"
+        x="930.0" y="671"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    SE1400
+  </text>
+
+  <text id="texto-26"
+        href="#nodo-26"
+        x="930.0" y="694.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    0cr / 2h
+  </text>
+
+
+
+  <circle id="circulo-27"
+          href="#nodo-27"
+          cx="1140.0" cy="100"
+          r="15.333333333333332"
+          fill="#9b59b6" stroke="white" stroke-width="1.45"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-27"
+        href="#nodo-27"
+        x="1140.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CS2303
+  </text>
+
+  <text id="texto-27"
+        href="#nodo-27"
+        x="1140.0" y="127.33333333333333"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 6h
+  </text>
+
+
+
+  <circle id="circulo-28"
+          href="#nodo-28"
+          cx="1140.0" cy="195"
+          r="17.0"
+          fill="#27ae60" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-28"
+        href="#nodo-28"
+        x="1140.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    FI2103
+  </text>
+
+  <text id="texto-28"
+        href="#nodo-28"
+        x="1140.0" y="224.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-29"
+          href="#nodo-29"
+          cx="1140.0" cy="290"
+          r="18.666666666666664"
+          fill="#1abc9c" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-29"
+        href="#nodo-29"
+        x="1140.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MA2104
+  </text>
+
+  <text id="texto-29"
+        href="#nodo-29"
+        x="1140.0" y="320.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-30"
+          href="#nodo-30"
+          cx="1140.0" cy="385"
+          r="17.0"
+          fill="#e74c3c" stroke="white" stroke-width="1.675"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-30"
+        href="#nodo-30"
+        x="1140.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MI2109
+  </text>
+
+  <text id="texto-30"
+        href="#nodo-30"
+        x="1140.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 9h
+  </text>
+
+
+
+  <circle id="circulo-31"
+          href="#nodo-31"
+          cx="1140.0" cy="480"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-31"
+        href="#nodo-31"
+        x="1140.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI2304
+  </text>
+
+  <text id="texto-31"
+        href="#nodo-31"
+        x="1140.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-32"
+          href="#nodo-32"
+          cx="1140.0" cy="575"
+          r="17.0"
+          fill="#1abc9c" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-32"
+        href="#nodo-32"
+        x="1140.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI2610
+  </text>
+
+  <text id="texto-32"
+        href="#nodo-32"
+        x="1140.0" y="604.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-33"
+          href="#nodo-33"
+          cx="1350.0" cy="100"
+          r="15.333333333333332"
+          fill="#9b59b6" stroke="white" stroke-width="1.375"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-33"
+        href="#nodo-33"
+        x="1350.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CS3404
+  </text>
+
+  <text id="texto-33"
+        href="#nodo-33"
+        x="1350.0" y="127.33333333333333"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 5h
+  </text>
+
+
+
+  <circle id="circulo-34"
+          href="#nodo-34"
+          cx="1350.0" cy="195"
+          r="18.666666666666664"
+          fill="#1abc9c" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-34"
+        href="#nodo-34"
+        x="1350.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MA2105
+  </text>
+
+  <text id="texto-34"
+        href="#nodo-34"
+        x="1350.0" y="225.66666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-35"
+          href="#nodo-35"
+          cx="1350.0" cy="290"
+          r="17.0"
+          fill="#e74c3c" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-35"
+        href="#nodo-35"
+        x="1350.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    MI3138
+  </text>
+
+  <text id="texto-35"
+        href="#nodo-35"
+        x="1350.0" y="319.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-36"
+          href="#nodo-36"
+          cx="1350.0" cy="385"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-36"
+        href="#nodo-36"
+        x="1350.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3308
+  </text>
+
+  <text id="texto-36"
+        href="#nodo-36"
+        x="1350.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-37"
+          href="#nodo-37"
+          cx="1350.0" cy="480"
+          r="17.0"
+          fill="#2980b9" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-37"
+        href="#nodo-37"
+        x="1350.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3407
+  </text>
+
+  <text id="texto-37"
+        href="#nodo-37"
+        x="1350.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-38"
+          href="#nodo-38"
+          cx="1350.0" cy="575"
+          r="17.0"
+          fill="#1abc9c" stroke="white" stroke-width="1.675"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-38"
+        href="#nodo-38"
+        x="1350.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3612
+  </text>
+
+  <text id="texto-38"
+        href="#nodo-38"
+        x="1350.0" y="604.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 9h
+  </text>
+
+
+
+  <circle id="circulo-39"
+          href="#nodo-39"
+          cx="1560.0" cy="100"
+          r="17.0"
+          fill="#2980b9" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-39"
+        href="#nodo-39"
+        x="1560.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CM3207
+  </text>
+
+  <text id="texto-39"
+        href="#nodo-39"
+        x="1560.0" y="129.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-40"
+          href="#nodo-40"
+          cx="1560.0" cy="195"
+          r="17.0"
+          fill="#e74c3c" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-40"
+        href="#nodo-40"
+        x="1560.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    ME2208
+  </text>
+
+  <text id="texto-40"
+        href="#nodo-40"
+        x="1560.0" y="224.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-41"
+          href="#nodo-41"
+          cx="1560.0" cy="290"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-41"
+        href="#nodo-41"
+        x="1560.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3206
+  </text>
+
+  <text id="texto-41"
+        href="#nodo-41"
+        x="1560.0" y="319.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-42"
+          href="#nodo-42"
+          cx="1560.0" cy="385"
+          r="17.0"
+          fill="#2980b9" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-42"
+        href="#nodo-42"
+        x="1560.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3403
+  </text>
+
+  <text id="texto-42"
+        href="#nodo-42"
+        x="1560.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-43"
+          href="#nodo-43"
+          cx="1560.0" cy="480"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-43"
+        href="#nodo-43"
+        x="1560.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3512
+  </text>
+
+  <text id="texto-43"
+        href="#nodo-43"
+        x="1560.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-44"
+          href="#nodo-44"
+          cx="1560.0" cy="575"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-44"
+        href="#nodo-44"
+        x="1560.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI3603
+  </text>
+
+  <text id="texto-44"
+        href="#nodo-44"
+        x="1560.0" y="604.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-45"
+          href="#nodo-45"
+          cx="1770.0" cy="100"
+          r="18.666666666666664"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-45"
+        href="#nodo-45"
+        x="1770.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4303
+  </text>
+
+  <text id="texto-45"
+        href="#nodo-45"
+        x="1770.0" y="130.66666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-46"
+          href="#nodo-46"
+          cx="1770.0" cy="195"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-46"
+        href="#nodo-46"
+        x="1770.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4306
+  </text>
+
+  <text id="texto-46"
+        href="#nodo-46"
+        x="1770.0" y="224.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-47"
+          href="#nodo-47"
+          cx="1770.0" cy="290"
+          r="18.666666666666664"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-47"
+        href="#nodo-47"
+        x="1770.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4307
+  </text>
+
+  <text id="texto-47"
+        href="#nodo-47"
+        x="1770.0" y="320.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-48"
+          href="#nodo-48"
+          cx="1770.0" cy="385"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-48"
+        href="#nodo-48"
+        x="1770.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4309
+  </text>
+
+  <text id="texto-48"
+        href="#nodo-48"
+        x="1770.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-49"
+          href="#nodo-49"
+          cx="1770.0" cy="480"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-49"
+        href="#nodo-49"
+        x="1770.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4505
+  </text>
+
+  <text id="texto-49"
+        href="#nodo-49"
+        x="1770.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-50"
+          href="#nodo-50"
+          cx="1980.0" cy="100"
+          r="15.333333333333332"
+          fill="#9b59b6" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-50"
+        href="#nodo-50"
+        x="1980.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    CS4402
+  </text>
+
+  <text id="texto-50"
+        href="#nodo-50"
+        x="1980.0" y="127.33333333333333"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    2cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-51"
+          href="#nodo-51"
+          cx="1980.0" cy="195"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-51"
+        href="#nodo-51"
+        x="1980.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4308
+  </text>
+
+  <text id="texto-51"
+        href="#nodo-51"
+        x="1980.0" y="224.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-52"
+          href="#nodo-52"
+          cx="1980.0" cy="290"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-52"
+        href="#nodo-52"
+        x="1980.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4802
+  </text>
+
+  <text id="texto-52"
+        href="#nodo-52"
+        x="1980.0" y="319.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-53"
+          href="#nodo-53"
+          cx="1980.0" cy="385"
+          r="17.0"
+          fill="#16a085" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-53"
+        href="#nodo-53"
+        x="1980.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI4803
+  </text>
+
+  <text id="texto-53"
+        href="#nodo-53"
+        x="1980.0" y="414.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-54"
+          href="#nodo-54"
+          cx="1980.0" cy="480"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-54"
+        href="#nodo-54"
+        x="1980.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5707
+  </text>
+
+  <text id="texto-54"
+        href="#nodo-54"
+        x="1980.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-55"
+          href="#nodo-55"
+          cx="1980.0" cy="575"
+          r="17.0"
+          fill="#c0392b" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-55"
+        href="#nodo-55"
+        x="1980.0" y="576"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    SO4604
+  </text>
+
+  <text id="texto-55"
+        href="#nodo-55"
+        x="1980.0" y="604.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-56"
+          href="#nodo-56"
+          cx="2190.0" cy="100"
+          r="18.666666666666664"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-56"
+        href="#nodo-56"
+        x="2190.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5302
+  </text>
+
+  <text id="texto-56"
+        href="#nodo-56"
+        x="2190.0" y="130.66666666666666"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-57"
+          href="#nodo-57"
+          cx="2190.0" cy="195"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-57"
+        href="#nodo-57"
+        x="2190.0" y="196"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5303
+  </text>
+
+  <text id="texto-57"
+        href="#nodo-57"
+        x="2190.0" y="224.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-58"
+          href="#nodo-58"
+          cx="2190.0" cy="290"
+          r="18.666666666666664"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-58"
+        href="#nodo-58"
+        x="2190.0" y="291"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5401
+  </text>
+
+  <text id="texto-58"
+        href="#nodo-58"
+        x="2190.0" y="320.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-59"
+          href="#nodo-59"
+          cx="2190.0" cy="385"
+          r="18.666666666666664"
+          fill="#e74c3c" stroke="white" stroke-width="1.225"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-59"
+        href="#nodo-59"
+        x="2190.0" y="386"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5402
+  </text>
+
+  <text id="texto-59"
+        href="#nodo-59"
+        x="2190.0" y="415.6666666666667"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    4cr / 3h
+  </text>
+
+
+
+  <circle id="circulo-60"
+          href="#nodo-60"
+          cx="2190.0" cy="480"
+          r="17.0"
+          fill="#8e44ad" stroke="white" stroke-width="1.3"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-60"
+        href="#nodo-60"
+        x="2190.0" y="481"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5601
+  </text>
+
+  <text id="texto-60"
+        href="#nodo-60"
+        x="2190.0" y="509.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    3cr / 4h
+  </text>
+
+
+
+  <circle id="circulo-61"
+          href="#nodo-61"
+          cx="2400.0" cy="100"
+          r="32.0"
+          fill="#8e44ad" stroke="white" stroke-width="4.0"
+          filter="url(#sombra)" opacity="0.9"/>
+
+  <text id="sigla-61"
+        href="#nodo-61"
+        x="2400.0" y="101"
+        text-anchor="middle" dominant-baseline="middle"
+        font-family="Arial,sans-serif" font-size="8"
+        font-weight="bold" fill="white">
+    PI5901
+  </text>
+
+  <text id="texto-61"
+        href="#nodo-61"
+        x="2400.0" y="144.0"
+        text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" fill="#2c3e50">
+    12cr / 40h
+  </text>
+
+
+</svg>
